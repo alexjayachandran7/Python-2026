@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Naalum – Home & Kitchen Delivered</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ─── NAVBAR ─── -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">
+        <span class="logo-icon">🏠</span>
+        <span class="logo-text">naalum<span class="dot">.com</span></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#features">Why Us</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#contact" class="btn-nav">Shop Now</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ─── HERO ─── -->
+  <section class="hero" id="home">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+    <div class="container hero-inner">
+      <div class="hero-text" data-aos="fade-right">
+        <span class="hero-badge">✨ Fast & Fresh Delivery</span>
+        <h1>Your Home Deserves<br /><span class="gradient-text">the Best</span></h1>
+        <p>Discover premium home & kitchen essentials delivered straight to your door — same day, every day.</p>
+        <div class="hero-cta">
+          <a href="#products" class="btn btn-primary">Explore Products</a>
+          <a href="#about" class="btn btn-ghost">Learn More</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>5K+</strong><span>Happy Customers</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><strong>500+</strong><span>Products</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><strong>1–3hr</strong><span>Delivery</span></div>
+        </div>
+      </div>
+      <div class="hero-image" data-aos="fade-left">
+        <div class="hero-card hero-card-main">
+          <div class="hero-emoji-grid">
+            <span>🍳</span><span>🥣</span><span>🫖</span>
+            <span>🧹</span><span>🏠</span><span>🧴</span>
+            <span>🥄</span><span>🧺</span><span>🕯️</span>
+          </div>
+        </div>
+        <div class="floating-badge badge-top">
+          <span>🚀</span> Same-day delivery
+        </div>
+        <div class="floating-badge badge-bottom">
+          <span>⭐</span> 4.9 / 5 Rating
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── ABOUT ─── -->
+  <section class="about section" id="about">
+    <div class="container about-inner">
+      <div class="about-visual" data-aos="fade-right">
+        <div class="about-card">
+          <div class="about-icon-row">
+            <div class="icon-box">🏡</div>
+            <div class="icon-box">❤️</div>
+            <div class="icon-box">🌿</div>
+          </div>
+          <h3>Home is where the heart is</h3>
+          <p>We handpick every product so your home feels perfect.</p>
+          <div class="about-tag-row">
+            <span class="tag">Quality</span>
+            <span class="tag">Affordable</span>
+            <span class="tag">Eco-friendly</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-text" data-aos="fade-left">
+        <span class="section-label">Our Story</span>
+        <h2 class="section-title">Born from a love for<br /><span class="gradient-text">beautiful homes</span></h2>
+        <p>Naalum was founded with a simple idea — everyone deserves a well-equipped, stylish home without the hassle of long trips to the store. We bring carefully curated home & kitchen products directly to families, saving time and elevating everyday living.</p>
+        <p>From the first coffee of the morning to the last sweep at night, our products are part of your daily rhythm.</p>
+        <a href="#products" class="btn btn-primary">Browse Our Range</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CATEGORIES ─── -->
+  <section class="categories section" id="categories">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-label">What We Offer</span>
+        <h2 class="section-title">Shop by <span class="gradient-text">Category</span></h2>
+        <p>Hundreds of products across every corner of your home.</p>
+      </div>
+      <div class="categories-grid">
+        <div class="category-card" data-aos="zoom-in" style="--delay:.05s">
+          <div class="cat-icon">🍳</div>
+          <h3>Cookware</h3>
+          <p>Pans, pots, woks & more for every recipe</p>
+          <span class="cat-count">120+ items</span>
+        </div>
+        <div class="category-card" data-aos="zoom-in" style="--delay:.1s">
+          <div class="cat-icon">🧹</div>
+          <h3>Cleaning</h3>
+          <p>Keep every surface spotless with ease</p>
+          <span class="cat-count">80+ items</span>
+        </div>
+        <div class="category-card" data-aos="zoom-in" style="--delay:.15s">
+          <div class="cat-icon">🛋️</div>
+          <h3>Home Decor</h3>
+          <p>Accents that make your space shine</p>
+          <span class="cat-count">95+ items</span>
+        </div>
+        <div class="category-card" data-aos="zoom-in" style="--delay:.2s">
+          <div class="cat-icon">🧴</div>
+          <h3>Bath & Laundry</h3>
+          <p>Daily essentials for a fresh routine</p>
+          <span class="cat-count">70+ items</span>
+        </div>
+        <div class="category-card" data-aos="zoom-in" style="--delay:.25s">
+          <div class="cat-icon">🥣</div>
+          <h3>Dining & Serveware</h3>
+          <p>Plates, bowls and table accessories</p>
+          <span class="cat-count">60+ items</span>
+        </div>
+        <div class="category-card" data-aos="zoom-in" style="--delay:.3s">
+          <div class="cat-icon">🌱</div>
+          <h3>Eco Products</h3>
+          <p>Sustainable choices for a greener home</p>
+          <span class="cat-count">45+ items</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── WHY US ─── -->
+  <section class="features section" id="features">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-label">Why Naalum</span>
+        <h2 class="section-title">The smarter way to <span class="gradient-text">shop</span></h2>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card" data-aos="fade-up" style="--delay:.05s">
+          <div class="feature-icon">⚡</div>
+          <h3>Lightning Delivery</h3>
+          <p>Order before noon and receive your items the same afternoon, right at your doorstep.</p>
+        </div>
+        <div class="feature-card" data-aos="fade-up" style="--delay:.1s">
+          <div class="feature-icon">🛡️</div>
+          <h3>Quality Guaranteed</h3>
+          <p>Every product passes our 5-step quality check. Not happy? Full refund, no questions asked.</p>
+        </div>
+        <div class="feature-card" data-aos="fade-up" style="--delay:.15s">
+          <div class="feature-icon">💸</div>
+          <h3>Best Prices</h3>
+          <p>We work directly with manufacturers to cut middlemen and pass the savings on to you.</p>
+        </div>
+        <div class="feature-card" data-aos="fade-up" style="--delay:.2s">
+          <div class="feature-icon">🌱</div>
+          <h3>Eco Packaging</h3>
+          <p>All orders are packed in 100% recycled, plastic-free materials. Good for you and the planet.</p>
+        </div>
+        <div class="feature-card" data-aos="fade-up" style="--delay:.25s">
+          <div class="feature-icon">📱</div>
+          <h3>Easy Ordering</h3>
+          <p>Order via website or WhatsApp in under 60 seconds. Track your delivery in real time.</p>
+        </div>
+        <div class="feature-card" data-aos="fade-up" style="--delay:.3s">
+          <div class="feature-icon">💬</div>
+          <h3>24/7 Support</h3>
+          <p>Real humans ready to help you anytime. We pride ourselves on exceptional customer care.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── PRODUCTS ─── -->
+  <section class="products section" id="products">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-label">Top Picks</span>
+        <h2 class="section-title">Customer <span class="gradient-text">Favourites</span></h2>
+        <p>Our most loved products this month.</p>
+      </div>
+      <div class="products-grid">
+        <div class="product-card" data-aos="fade-up" style="--delay:.05s">
+          <div class="product-img">🥘</div>
+          <div class="product-info">
+            <span class="product-badge">Best Seller</span>
+            <h3>Non-stick Casserole Set</h3>
+            <p>3-piece set, ceramic coated, dishwasher safe</p>
+            <div class="product-footer">
+              <span class="price">₹1,299</span>
+              <button class="btn-add">+ Add</button>
+            </div>
+          </div>
+        </div>
+        <div class="product-card" data-aos="fade-up" style="--delay:.1s">
+          <div class="product-img">🫖</div>
+          <div class="product-info">
+            <span class="product-badge new">New</span>
+            <h3>Glass Tea Kettle</h3>
+            <p>Borosilicate glass, 1.5L, stove-safe</p>
+            <div class="product-footer">
+              <span class="price">₹849</span>
+              <button class="btn-add">+ Add</button>
+            </div>
+          </div>
+        </div>
+        <div class="product-card" data-aos="fade-up" style="--delay:.15s">
+          <div class="product-img">🧹</div>
+          <div class="product-info">
+            <span class="product-badge">Top Rated</span>
+            <h3>Spin Mop Set</h3>
+            <p>360° rotating head with bucket & wringer</p>
+            <div class="product-footer">
+              <span class="price">₹699</span>
+              <button class="btn-add">+ Add</button>
+            </div>
+          </div>
+        </div>
+        <div class="product-card" data-aos="fade-up" style="--delay:.2s">
+          <div class="product-img">🕯️</div>
+          <div class="product-info">
+            <span class="product-badge new">New</span>
+            <h3>Aromatherapy Candle Set</h3>
+            <p>Soy wax, 6 scents, 40hr burn time each</p>
+            <div class="product-footer">
+              <span class="price">₹499</span>
+              <button class="btn-add">+ Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── TESTIMONIALS ─── -->
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-label">Customer Love</span>
+        <h2 class="section-title">What people <span class="gradient-text">say</span></h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card" data-aos="fade-up" style="--delay:.05s">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p>"Naalum has completely changed how I stock my kitchen. The quality is incredible and delivery is always on time!"</p>
+          <div class="reviewer">
+            <div class="avatar">P</div>
+            <div>
+              <strong>Priya Sharma</strong>
+              <span>Chennai</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card" data-aos="fade-up" style="--delay:.1s">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p>"I ordered a mop set at 10am and it arrived by 1pm! Absolutely love the service and the product works perfectly."</p>
+          <div class="reviewer">
+            <div class="avatar">R</div>
+            <div>
+              <strong>Rajan Kumar</strong>
+              <span>Coimbatore</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card" data-aos="fade-up" style="--delay:.15s">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p>"Great prices, eco-friendly packaging, and the candle set smells amazing. My go-to shop for everything home!"</p>
+          <div class="reviewer">
+            <div class="avatar">A</div>
+            <div>
+              <strong>Anitha Menon</strong>
+              <span>Madurai</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CTA / CONTACT ─── -->
+  <section class="cta section" id="contact">
+    <div class="container cta-inner" data-aos="zoom-in">
+      <div class="cta-content">
+        <h2>Ready to transform<br /><span class="gradient-text">your home?</span></h2>
+        <p>Shop hundreds of home & kitchen products at naalum.com — with lightning-fast delivery to your door.</p>
+        <div class="cta-actions">
+          <a href="https://naalum.com" target="_blank" class="btn btn-primary btn-lg">Visit naalum.com</a>
+          <a href="https://wa.me/919999999999" target="_blank" class="btn btn-whatsapp">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            WhatsApp Us
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="logo">
+          <span class="logo-icon">🏠</span>
+          <span class="logo-text">naalum<span class="dot">.com</span></span>
+        </a>
+        <p>Delivering happiness, one home at a time.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram">📸</a>
+          <a href="#" aria-label="Facebook">👥</a>
+          <a href="#" aria-label="WhatsApp">💬</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">Track Order</a></li>
+          <li><a href="#">Return Policy</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Get in Touch</h4>
+        <p>📧 hello@naalum.com</p>
+        <p>📞 +91 99999 99999</p>
+        <p>📍 Tamil Nadu, India</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Naalum.com · All rights reserved · Made with ❤️ in India</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
